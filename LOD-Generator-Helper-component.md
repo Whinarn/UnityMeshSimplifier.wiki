@@ -6,6 +6,10 @@ It works by collecting all the meshes in mesh renderers and mesh filters on the 
 
 The examples shown below make use of a free asset on the Unity Asset store: https://assetstore.unity.com/packages/3d/characters/humanoids/sci-fi/free-biomechanical-mutant-166330
 
+## Important
+
+Please always keep your project backed up or in a version control system in case you experience problems using this library. This component will make changes to your *game objects* as well as creating and deleting assets automatically based on your actions such as generating LODs or destroying them. It will make it's best to avoid making these mistakes, but we cannot guarantee that it will not happen. Therefor please **always** use this with cation. Having your projects in a version control system will truly save you from a lot of pain.
+
 ## Add the component to a Game Object
 
 First select the *game object* that you wish to generate LODs for (please note that this can both be an object in the scene as well as a prefab) and then add the `LOD Generator Helper` component in the inspector:\
@@ -54,3 +58,20 @@ You should now see something like this in your inspector:
 | Skinned Motion Vectors | If skinned motion vectors should be enabled for the created renderer. |
 | Light Probe Usage | Specifies the light probe usage for the created renderer. You can read more about this [here](https://docs.unity3d.com/2021.1/Documentation/ScriptReference/Rendering.LightProbeUsage.html). |
 | Reflection Probe Usage | Specifies the reflection probe usage for the created renderer. You can read more about this [here](https://docs.unity3d.com/2021.1/Documentation/ScriptReference/Rendering.ReflectionProbeUsage.html). |
+
+## Generating LODs
+
+Once you have configured the component, you will want to generate the LODs to preview the result.
+
+![Resulting component](images/lod_generator_helper_generate1.jpg)
+
+You should now see something like this, where your **LOD Generator Helper** has fewer options and a newly created *LOD Group* component.
+![Resulting LOD Group](images/lod_generator_helper_generate2.jpg)
+
+The `Copy Visibility Changes` button is there to copy changes made to the *LOD Group* component back to the **LOD Generator Helper** component, if you have moved the sliders around and want them to be remembered if you wish to reconfigure.
+
+Have in mind that generating LODs will create a *LOD Group* component on the same *game object* that you have the **LOD Generator Helper** component, and will create additional game objects with renderers for the LOD levels. In addition to this, the simplified meshes will be saved as assets in your Unity project. When you click on `Destroy LODs` then we will attempt to clean up any automatically created *game objects* and assets in your project related to the same *game object*. So therefore it is **always** important to make backups or keep your files versioned in a [VCS](https://en.wikipedia.org/wiki/Version_control), so that you can easily revert if things break.
+
+## Destroy LODs
+
+After having generated LODs you can choose to `Destroy LODs` if you want to go back to the settings to reconfigure and try again. This is in most case necessary in order to experiment with the parameters for achieving the best result possible.
