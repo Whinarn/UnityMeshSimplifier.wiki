@@ -2,7 +2,7 @@
 
 The **LOD Generator Helper** component is there to make it possible for you to easily generate [LODs](https://docs.unity3d.com/Manual/LevelOfDetail.html) for *game objects* in Unity without writing any code.
 
-It works by collecting all the meshes in mesh renderers and mesh filters on the same *game object* or any child object where the component is attached, then potentially combines them into a single mesh and reduces the triangle count in different levels and automatically creating a [LOD Group component](https://docs.unity3d.com/Manual/class-LODGroup.html) already setup based on your settings on the **LOD Generator Helper** component.
+It works by collecting all the meshes in mesh renderers and mesh filters on the same *game object* or any child object where the component is attached, then potentially combines them into a single mesh and reduces the triangle count in different levels and automatically creating a [LOD Group component](https://docs.unity3d.com/Manual/class-LODGroup.html) already setup based on your settings on the **LOD Generator Helper** component. This will work with both regular and skinned meshes, meaning that even animated meshes is easily handled.
 
 The examples shown below make use of a free asset on the Unity Asset store: https://assetstore.unity.com/packages/3d/characters/humanoids/sci-fi/free-biomechanical-mutant-166330
 
@@ -75,3 +75,13 @@ Have in mind that generating LODs will create a *LOD Group* component on the sam
 ## Destroy LODs
 
 After having generated LODs you can choose to `Destroy LODs` if you want to go back to the settings to reconfigure and try again. This is in most case necessary in order to experiment with the parameters for achieving the best result possible.
+
+## Inspecting the result
+
+You can easily select the LOD level *game objects* in the `Hierarchy` window and see the result in the `Scene` window. Look for the `_UMS_LODs_` *game object*.
+
+The first level with 100% quality:
+![Result 100%](images/lod_generator_helper_result1.jpg)
+
+The last level with 20% quality:
+![Result 100%](images/lod_generator_helper_result2.jpg)
