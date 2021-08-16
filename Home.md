@@ -5,6 +5,7 @@ The documentation is unfortunately not the best when it comes to this project. B
 ## Installing
 
 * [Installing through package manager](https://github.com/Whinarn/UnityMeshSimplifier/wiki/Installing-through-package-manager)
+* [Installing through OpenUPM](https://github.com/Whinarn/UnityMeshSimplifier/wiki/Installing-through-OpenUPM)
 * [Installing by manually editing manifest.json](https://github.com/Whinarn/UnityMeshSimplifier/wiki/Installing-by-manually-editing-manifest.json)
 
 ## Components
