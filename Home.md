@@ -4,9 +4,9 @@ The documentation is unfortunately not the best when it comes to this project. B
 
 ## Installing
 
-[Installing through package manager](https://github.com/Whinarn/UnityMeshSimplifier/wiki/Installing-through-package-manager)
-[Installing by manually editing manifest.json](https://github.com/Whinarn/UnityMeshSimplifier/wiki/Installing-by-manually-editing-manifest.json)
+* [Installing through package manager](https://github.com/Whinarn/UnityMeshSimplifier/wiki/Installing-through-package-manager)
+* [Installing by manually editing manifest.json](https://github.com/Whinarn/UnityMeshSimplifier/wiki/Installing-by-manually-editing-manifest.json)
 
 ## Components
 
-[LOD Generator Helper component](https://github.com/Whinarn/UnityMeshSimplifier/wiki/LOD-Generator-Helper-component)
+* [LOD Generator Helper component](https://github.com/Whinarn/UnityMeshSimplifier/wiki/LOD-Generator-Helper-component)
