@@ -1,3 +1,11 @@
 Welcome to the UnityMeshSimplifier wiki!
 
-More coming soon!
+The documentation is unfortunately not the best when it comes to this project. But this is the place where the most up to date documentation will be. If you have feedback, feel free to open up an issue.
+
+## Installing
+
+[Installing through package manager](https://github.com/Whinarn/UnityMeshSimplifier/wiki/Installing-through-package-manager)
+
+## Components
+
+[LOD Generator Helper component](https://github.com/Whinarn/UnityMeshSimplifier/wiki/LOD-Generator-Helper-component)
