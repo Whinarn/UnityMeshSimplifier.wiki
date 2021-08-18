@@ -7,19 +7,68 @@ The **Mesh Simplifier API** is where the actual mesh simplification (or decimati
 You will find the API in the `MeshSimplifier` class of the `UnityMeshSimplifier` interface.
 
 ### Constructors
+
 | Name | Summary |
 | ------------- | ------------- |
 | MeshSimplifier() | Creates a new mesh simplifier. |
-| MeshSimplifier(Mesh mesh) | Creates a new mesh simplifier and initializes a mesh directly. |
+| MeshSimplifier([Mesh](https://docs.unity3d.com/ScriptReference/Mesh.html) mesh) | Creates a new mesh simplifier and initializes a mesh directly. |
 
 ### Properties
+
 | Type | Name | Summary | Default value |
 | ------------- | ------------- | ------------- | ------------- |
-| [SimplificationOptions](#SimplificationOptions) | SimplificationOptions | Gets or sets all of the simplification options as a single block. | SimplificationOptions.Default |
+| [SimplificationOptions](#simplificationoptions) | SimplificationOptions | Gets or sets all of the simplification options as a single block. | SimplificationOptions.Default |
 | bool | Verbose | Gets or sets if verbose information should be printed to the console. | false |
-| bool | TODO | More here! | false |
+| [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html)[] | Vertices | Gets or sets the vertex positions. | null |
+| int | SubMeshCount | Gets the count of sub-meshes. | |
+| int | BlendShapeCount | Gets the count of blend shapes. | |
+| [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html)[] | Normals | Gets or sets the vertex normals. | null |
+| [Vector4](https://docs.unity3d.com/ScriptReference/Vector4.html)[] | Tangents | Gets or sets the vertex tangents. | null |
+| [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html)[] | UV1 | Gets or sets the vertex 2D UV set 1. | null |
+| [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html)[] | UV2 | Gets or sets the vertex 2D UV set 2. | null |
+| [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html)[] | UV3 | Gets or sets the vertex 2D UV set 3. | null |
+| [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html)[] | UV4 | Gets or sets the vertex 2D UV set 4. | null |
+| [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html)[] | UV5 | Gets or sets the vertex 2D UV set 5. | null |
+| [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html)[] | UV6 | Gets or sets the vertex 2D UV set 6. | null |
+| [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html)[] | UV7 | Gets or sets the vertex 2D UV set 7. | null |
+| [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html)[] | UV8 | Gets or sets the vertex 2D UV set 8. | null |
+| [Color](https://docs.unity3d.com/ScriptReference/Color.html)[] | Colors | Gets or sets the vertex colors. | null |
+| [BoneWeight](https://docs.unity3d.com/ScriptReference/BoneWeight.html)[] | BoneWeights | Gets or sets the vertex bone weights. | null |
 
-## SimplificationOptions
+### Methods
+
+| Type | Name | Summary |
+| ------------- | ------------- | ------------- |
+| int[][] | GetAllSubMeshTriangles() | Returns the triangle indices for all sub-meshes. |
+| int[] | GetSubMeshTriangles(int subMeshIndex) | Returns the triangle indices for a specific sub-mesh. |
+| void | ClearSubMeshes() | Clears out all sub-meshes. |
+| void | AddSubMeshTriangles(int[] triangles) | Adds a sub-mesh triangle indices for a specific sub-mesh. |
+| void | AddSubMeshTriangles(int[][] triangles) | Adds several sub-meshes at once with their triangle indices for each sub-mesh. |
+| [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html)[] | GetUVs2D(int channel) | Returns the UVs (2D) from a specific channel. |
+| [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html)[] | GetUVs3D(int channel) | Returns the UVs (3D) from a specific channel. |
+| [Vector4](https://docs.unity3d.com/ScriptReference/Vector4.html)[] | GetUVs4D(int channel) | Returns the UVs (4D) from a specific channel. |
+| void | GetUVs(int channel, List<[Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html)> uvs) | Returns the UVs (2D) from a specific channel. |
+| void | GetUVs(int channel, List<[Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html)> uvs) | Returns the UVs (3D) from a specific channel. |
+| void | GetUVs(int channel, List<[Vector4](https://docs.unity3d.com/ScriptReference/Vector4.html)> uvs) | Returns the UVs (4D) from a specific channel. |
+| void | SetUVs(int channel, IList<[Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html)> uvs) | Sets the UVs (2D) for a specific channel. |
+| void | SetUVs(int channel, IList<[Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html)> uvs) | Sets the UVs (3D) for a specific channel. |
+| void | SetUVs(int channel, IList<[Vector4](https://docs.unity3d.com/ScriptReference/Vector4.html)> uvs) | Sets the UVs (4D) for a specific channel. |
+| void | SetUVs(int channel, IList<[Vector4](https://docs.unity3d.com/ScriptReference/Vector4.html)> uvs, int uvComponentCount) | Sets the UVs for a specific channel with a specific count of UV components. |
+| void | SetUVsAuto(int channel, IList<[Vector4](https://docs.unity3d.com/ScriptReference/Vector4.html)> uvs) | Sets the UVs for a specific channel and automatically detects the used components. |
+| [BlendShape](#blendshape)[] | GetAllBlendShapes() | Returns all blend shapes. |
+| [BlendShape](#blendshape) | GetBlendShape(int blendShapeIndex) | Returns a specific blend shape. |
+| void | ClearBlendShapes() | Clears all blend shapes. |
+| void | AddBlendShape([BlendShape](#blendshape) blendShape) | Adds a blend shape. |
+| void | AddBlendShapes([BlendShape](#blendshape)[] blendShapes) | Adds several blend shapes. |
+| void | Initialize([Mesh](https://docs.unity3d.com/ScriptReference/Mesh.html) mesh) | Initializes the algorithm with the original mesh. |
+| void | SimplifyMesh(float quality) | Simplifies the mesh to a desired quality. |
+| void | SimplifyMeshLossless() | Simplifies the mesh without losing too much quality. |
+| [Mesh](https://docs.unity3d.com/ScriptReference/Mesh.html) | ToMesh() | Returns the resulting mesh. |
+
+## Structs
+
+### SimplificationOptions
+
 | Type | Name | Summary | Default value |
 | ------------- | ------------- | ------------- | ------------- |
 | bool | PreserveBorderEdges | If the border edges should be preserved. | false |
@@ -32,6 +81,22 @@ You will find the API in the `MeshSimplifier` class of the `UnityMeshSimplifier`
 | double | Agressiveness | The agressiveness of the mesh simplification. Higher number equals higher quality, but more expensive to run. | 7.0 |
 | bool | ManualUVComponentCount | If a manual UV component count should be used (set by UVComponentCount), instead of the automatic detection. | false |
 | int | UVComponentCount | The UV component count. The same UV component count will be used on all UV channels. | 2 |
+
+### BlendShape
+
+| Type | Name | Summary |
+| ------------- | ------------- | ------------- |
+| string | ShapeName | The name of the blend shape. |
+| [BlendShapeFrame](#blendshapeframe)[] | Frames | The blend shape frames. |
+
+### BlendShapeFrame
+
+| Type | Name | Summary |
+| ------------- | ------------- | ------------- |
+| float | FrameWeight | The weight of the blend shape frame. |
+| [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html)[] | DeltaVertices | The delta vertices of the blend shape frame. |
+| [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html)[] | DeltaNormals | The delta normals of the blend shape frame. |
+| [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html)[] | DeltaTangents | The delta tangents of the blend shape frame. |
 
 ## Examples
 
