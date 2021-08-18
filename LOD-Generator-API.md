@@ -46,7 +46,7 @@ You will find the API in the `LODGenerator` class of the `UnityMeshSimplifier` i
 using UnityEngine;
 using UnityMeshSimplifier;
 
-public class LodGeneratorExamples : MonoBehaviour
+public class AutoGenerateLODs: MonoBehaviour
 {
     [SerializeField, Tooltip("The simplification options.")]
     private SimplificationOptions simplificationOptions = SimplificationOptions.Default;
