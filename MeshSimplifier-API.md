@@ -110,7 +110,7 @@ public class SimplifyChildren: MonoBehaviour
     [SerializeField, Range(0f, 1f), Tooltip("The desired quality of the simplified mesh.")]
     private float quality = 0.5f;
 
-    void Start()
+    private void Start()
     {
         Simplify();
     }
@@ -154,7 +154,7 @@ public class SimplifyExamples : MonoBehaviour
     [SerializeField, Range(0f, 1f), Tooltip("The desired quality of the simplified mesh.")]
     private float quality = 0.5f;
 
-    void Start()
+    private void Start()
     {
         Simplify();
     }
