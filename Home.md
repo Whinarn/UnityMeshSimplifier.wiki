@@ -14,4 +14,4 @@ The documentation is unfortunately not the best when it comes to this project. B
 
 ## API
 
-* [MeshSimplifier API](https://github.com/Whinarn/UnityMeshSimplifier/wiki/MeshSimplifier-API)
+* [Mesh Simplifier API](https://github.com/Whinarn/UnityMeshSimplifier/wiki/Mesh-Simplifier-API)
