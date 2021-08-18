@@ -102,6 +102,7 @@ You will find the API in the `MeshSimplifier` class of the `UnityMeshSimplifier`
 
 ### Simplify all MeshFilters on children of a game object at runtime
 
+This example will not work with skinned and animated meshes.
 ```c#
 using UnityEngine;
 
@@ -149,7 +150,7 @@ public class SimplifyChildren: MonoBehaviour
 using UnityEngine;
 
 [RequireComponent(typeof(MeshFilter))]
-public class SimplifyExamples : MonoBehaviour
+public class SimplifySimple: MonoBehaviour
 {
     [SerializeField, Range(0f, 1f), Tooltip("The desired quality of the simplified mesh.")]
     private float quality = 0.5f;
