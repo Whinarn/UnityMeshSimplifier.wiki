@@ -1,6 +1,6 @@
 Welcome to the UnityMeshSimplifier wiki!
 
-The documentation is unfortunately not the best when it comes to this project. But this is the place where the most up to date documentation will be. If you have feedback, feel free to open up an issue.
+If you feel like there's documentation missing or that it's unclear somewhere, or perhaps you just have suggestions or other types of feedback, feel free to open up an issue and let me know.
 
 ## Installing
 
@@ -12,6 +12,7 @@ The documentation is unfortunately not the best when it comes to this project. B
 
 * [LOD Generator Helper component](https://github.com/Whinarn/UnityMeshSimplifier/wiki/LOD-Generator-Helper-component)
 
-## API
+## APIs
 
 * [Mesh Simplifier API](https://github.com/Whinarn/UnityMeshSimplifier/wiki/Mesh-Simplifier-API)
+* [LOD Generator API](https://github.com/Whinarn/UnityMeshSimplifier/wiki/LOD-Generator-API)
