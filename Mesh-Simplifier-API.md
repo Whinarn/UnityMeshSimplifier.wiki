@@ -4,7 +4,7 @@ The **Mesh Simplifier API** is where the actual mesh simplification (or decimati
 
 ## API
 
-You will find the API in the `MeshSimplifier` class of the `UnityMeshSimplifier` interface.
+You will find the API in the `MeshSimplifier` class of the `UnityMeshSimplifier` interface. You will have to create an instance of the class before you can use it.
 
 ### Constructors
 
