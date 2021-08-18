@@ -11,3 +11,7 @@ The documentation is unfortunately not the best when it comes to this project. B
 ## Components
 
 * [LOD Generator Helper component](https://github.com/Whinarn/UnityMeshSimplifier/wiki/LOD-Generator-Helper-component)
+
+## API
+
+* [MeshSimplifier API](https://github.com/Whinarn/UnityMeshSimplifier/wiki/MeshSimplifier-API)
