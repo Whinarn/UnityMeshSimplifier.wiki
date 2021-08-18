@@ -100,7 +100,7 @@ You will find the API in the `MeshSimplifier` class of the `UnityMeshSimplifier`
 
 ## Examples
 
-### Simplify all MeshFilters on children of a game object
+### Simplify all MeshFilters on children of a game object at runtime
 
 ```c#
 using UnityEngine;
@@ -143,7 +143,7 @@ public class SimplifyChildren: MonoBehaviour
 }
 ```
 
-### Simplify MeshFilter on game object manually with only vertices and indices
+### Simplify MeshFilter on game object at runtime manually with only vertices and indices
 
 ```c#
 using UnityEngine;
