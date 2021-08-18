@@ -146,6 +146,7 @@ public class SimplifyChildren: MonoBehaviour
 
 ### Simplify MeshFilter on game object at runtime manually with only vertices and indices
 
+Please note that this example is only to show the possibility of manually providing vertices etc, in most cases in Unity you will want to use the `Initialize` and `ToMesh` methods that will take care of most cases automatically, directly through a [Mesh](https://docs.unity3d.com/ScriptReference/Mesh.html).
 ```c#
 using UnityEngine;
 
