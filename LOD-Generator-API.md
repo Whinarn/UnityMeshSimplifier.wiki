@@ -8,7 +8,7 @@ For the non-programmers out there, you are more likely interested in the [LOD Ge
 
 You will find the API in the `LODGenerator` class of the `UnityMeshSimplifier` interface. The class is static, so no instance has to be created for this, since it doesn't maintain a state.
 
-### Methods
+### Static Methods
 
 | Type | Name | Summary |
 | ------------- | ------------- | ------------- |
